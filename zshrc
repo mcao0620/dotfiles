@@ -11,7 +11,7 @@
 # confirmations, etc.) must go above this block; everything else may go below.
 if [[ -r "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh" ]]; then
   source "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh"
-i
+fi
 
 # ------------------------------------
 #       Exports, Sources, Setup 
@@ -70,6 +70,7 @@ alias gf='git fetch'
 alias home='cd ~'
 alias config='cd ~/dev/dotfiles'
 alias vim='nvim'
+alias cdx='codex --model gpt-6.2-sol --config model_reasoning_effort="medium"'
 
 # ------------------------------------
 #        zsh Vim mode
