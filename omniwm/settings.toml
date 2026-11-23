@@ -10,7 +10,7 @@ width = 1.5
 
 [borders.color]
 alpha = 0.65
-blue = 0.70
+blue = 0.7
 green = 0.58
 red = 0.48
 
@@ -292,6 +292,7 @@ minHeight = 420.0
 minWidth = 500.0
 
 [[appRules]]
+assignToWorkspace = "9"
 bundleId = "com.spotify.client"
 id = "2DE9390B-0DB4-4D0C-9ABA-06F76F1D4EA9"
 minHeight = 600.0
@@ -304,6 +305,7 @@ minHeight = 500.0
 minWidth = 800.0
 
 [[appRules]]
+assignToWorkspace = "6"
 bundleId = "com.mitchellh.ghostty"
 id = "7876C9EF-437E-4D4F-9C27-B1B02F4AABCE"
 minHeight = 48.0
@@ -316,10 +318,46 @@ minHeight = 650.0
 minWidth = 930.0
 
 [[appRules]]
+assignToWorkspace = "4"
 bundleId = "com.apple.MobileSMS"
 id = "552FB77D-BF0E-4737-90A6-B5BC6986C579"
 minHeight = 320.0
 minWidth = 660.0
+
+[[appRules]]
+assignToWorkspace = "6"
+bundleId = "com.todesktop.230313mzl4w4u92"
+id = "977B3C4E-9D2F-4C39-83F7-48E9BE11773C"
+
+[[appRules]]
+assignToWorkspace = "6"
+bundleId = "com.jetbrains.goland"
+id = "F17CFC68-8498-4BF2-B5B8-068C8CA1E18D"
+
+[[appRules]]
+assignToWorkspace = "1"
+bundleId = "company.thebrowser.Browser"
+id = "088B57CB-12BC-4279-A716-206CE6CB71A9"
+
+[[appRules]]
+assignToWorkspace = "15"
+bundleId = "com.tinyspeck.slackmacgap"
+id = "CCD8521A-25AE-4829-B213-DEB3AFD86333"
+
+[[appRules]]
+assignToWorkspace = "6"
+bundleId = "com.figma.Desktop"
+id = "DCF1AC31-D2E7-4775-97F9-E80C589C43BA"
+
+[[appRules]]
+assignToWorkspace = "11"
+bundleId = "md.obsidian"
+id = "1AB02559-D905-43FB-BAF3-B0BE75E49691"
+
+[[appRules]]
+bundleId = "com.glean.desktop"
+id = "B4AF69E3-D579-45C2-A58E-D06ED92C6810"
+layout = "float"
 
 [[hotkeys]]
 binding = "Unassigned"
@@ -772,6 +810,58 @@ id = "moveColumnToWorkspace.7"
 [[hotkeys]]
 binding = "Unassigned"
 id = "moveColumnToWorkspace.8"
+
+[[hotkeys]]
+binding = "Unassigned"
+id = "moveColumnToWorkspace.9"
+
+[[hotkeys]]
+binding = "Unassigned"
+id = "moveColumnToWorkspace.10"
+
+[[hotkeys]]
+binding = "Unassigned"
+id = "moveColumnToWorkspace.11"
+
+[[hotkeys]]
+binding = "Unassigned"
+id = "moveColumnToWorkspace.12"
+
+[[hotkeys]]
+binding = "Unassigned"
+id = "moveColumnToWorkspace.13"
+
+[[hotkeys]]
+binding = "Unassigned"
+id = "moveColumnToWorkspace.14"
+
+[[hotkeys]]
+binding = "Unassigned"
+id = "moveColumnToWorkspace.15"
+
+[[hotkeys]]
+binding = "Unassigned"
+id = "moveColumnToWorkspace.16"
+
+[[hotkeys]]
+binding = "Unassigned"
+id = "moveColumnToWorkspace.17"
+
+[[hotkeys]]
+binding = "Unassigned"
+id = "moveColumnToWorkspace.18"
+
+[[hotkeys]]
+binding = "Unassigned"
+id = "moveColumnToWorkspace.19"
+
+[[hotkeys]]
+binding = "Unassigned"
+id = "moveColumnToWorkspace.20"
+
+[[hotkeys]]
+binding = "Unassigned"
+id = "moveColumnToWorkspace.21"
 
 [[hotkeys]]
 binding = "Control+Option+H"
@@ -1264,7 +1354,7 @@ id = "toggleSystemStats"
 [[workspaces]]
 displayName = "A"
 id = "AD36F001-C57E-41A5-AC1D-DF5249D007F0"
-layoutType = "niri"
+layoutType = "dwindle"
 name = "1"
 
 [workspaces.monitorAssignment]
