@@ -1,0 +1,26 @@
+# Linked to ~/Library/Application Support/lazygit/config.yml
+
+os:
+  # Inside Neovim's floating lazygit ($NVIM is set): open the file in that Neovim
+  # and keep lazygit alive. Anywhere else: open a fresh nvim.
+  edit: '[ -z "$NVIM" ] && nvim -- {{filename}} || nvim --server "$NVIM" --remote-send "<Cmd>FloatingLazygitEdit 1 {{filename}}<CR>"'
+  editAtLine: '[ -z "$NVIM" ] && nvim +{{line}} -- {{filename}} || nvim --server "$NVIM" --remote-send "<Cmd>FloatingLazygitEdit {{line}} {{filename}}<CR>"'
+  editAtLineAndWait: "nvim +{{line}} -- {{filename}}"
+  editInTerminal: false
+
+gui:
+  nerdFontsVersion: "3"
+  showRandomTip: false
+  # tokyonight moon (from tokyonight.nvim/extras/lazygit), to match Neovim
+  theme:
+    activeBorderColor: ["#ff966c", "bold"]
+    inactiveBorderColor: ["#589ed7"]
+    searchingActiveBorderColor: ["#ff966c", "bold"]
+    optionsTextColor: ["#82aaff"]
+    selectedLineBgColor: ["#2d3f76"]
+    cherryPickedCommitFgColor: ["#82aaff"]
+    cherryPickedCommitBgColor: ["#c099ff"]
+    markedBaseCommitFgColor: ["#82aaff"]
+    markedBaseCommitBgColor: ["#ffc777"]
+    unstagedChangesColor: ["#c53b53"]
+    defaultFgColor: ["#c8d3f5"]

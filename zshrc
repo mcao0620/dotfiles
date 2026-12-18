@@ -38,3 +38,8 @@ eval "$(/opt/homebrew/bin/brew shellenv zsh)"
 source /opt/homebrew/share/zsh-autosuggestions/zsh-autosuggestions.zsh
 
 source <(fzf --zsh)
+
+export EDITOR=nvim
+export VISUAL=nvim
+alias v=nvim
+alias lg=lazygit
